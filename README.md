@@ -1,46 +1,52 @@
-# PersonalAssistantAgents
+# Personal Assistant AI Agents
 
-Personal productivity and life management agents
+AI agent templates for personal productivity and life management.
 
 ## Agents Included
 
-| Agent | Purpose |
-|-------|---------|
-| `assistant/` | See agent prompt for details |
-| `recruitment/` | See agent prompt for details |
-| `projects/` | See agent prompt for details |
-| `pen-tester/` | See agent prompt for details |
+| Agent | Role | Expertise |
+|-------|------|-----------|
+| assistant/ | Personal Assistant | Calendar, tasks, email drafting, research |
+| recruitment/ | Job Search Agent (Jordan) | Resume writing, cover letters, job applications |
+| projects/ | Project Manager | Personal project tracking, task breakdown |
+| pen-tester/ | Penetration Tester (Rex) | Security testing, vulnerability assessment |
 
-## Usage
+## Quick Start
 
-1. Copy the agent folder(s) you want to your own agent system
-2. Replace placeholder values (marked with `{...}`) with your own:
-   - `{YOUR_NAME}` - Your name
-   - `{YOUR_COMPANY}` - Your company name
-   - `{YOUR_DOMAIN}` - Your domain
-   - `{YOUR_IP}` - Your server IP addresses
-   - etc.
-3. Customise the agent prompts for your specific needs
-4. Set up memory files as needed
+1. Clone: git clone https://github.com/aaroneisler/PersonalAssistantAgents.git
+2. Choose your agent folder
+3. Open agent_config/prompt.md and replace {YOUR_NAME}, {YOUR_LOCATION}, etc.
+4. Copy prompt into Claude, ChatGPT, or your preferred LLM
 
-## Structure
+## Placeholders to Replace
 
-Each agent follows this structure:
-```
-agent-name/
-├── agent_config/
-│   └── prompt.md      # Agent identity and instructions
-├── memory/
-│   ├── semantic_memory.md  # Facts and knowledge
-│   └── episodic_memory.md  # Session history
-└── knowledge_base/    # Optional domain-specific docs
-```
+- {YOUR_NAME} - Your name
+- {YOUR_LOCATION} - Your city/region  
+- {YOUR_DOMAIN} - Your personal website
+- {FAMILY_MEMBER} - Family member names
+
+## Agent Structure
+
+Each agent contains:
+- agent_config/prompt.md - Agent identity and instructions
+- memory/ - Knowledge files (start empty, build over time)
+- knowledge_base/ - Domain-specific reference docs (some agents)
+
+## Requirements
+
+- Any LLM with system prompt support (Claude, GPT-4, Gemini, etc.)
+- No installation required
+- No API keys needed beyond your AI platform
 
 ## License
 
-MIT License - Use freely, attribution appreciated.
+MIT License - See LICENSE file
+
+## Related Repositories
+
+- C-SuiteAgents - https://github.com/aaroneisler/C-SuiteAgents
+- CIOTeamAgents - https://github.com/aaroneisler/CIOTeamAgents
 
 ## Credits
 
 Created with the MadeAI Agent Framework.
-Exported: 2026-01-20 09:12
